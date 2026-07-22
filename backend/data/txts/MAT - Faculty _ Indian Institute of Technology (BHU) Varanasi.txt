@@ -1,0 +1,37 @@
+# Faculty Members
+
+| Name | Profile Link | Email | Phone | Area of Interest |
+|---|---|---|---|---|
+| Prof. Subir Das | https://www.iitbhu.ac.in/dept/mat/people/sdasapm | head.apm@iitbhu.ac.in |  |  |
+| Dr. Ashok Ji Gupta | https://www.iitbhu.ac.in/dept/mat/people/aguptaapm | agupta.apm@iitbhu.ac.in | +91-9450967574 | Theory of Rings & Modules, Coding Theory and Cryptography |
+| Dr. Lal Pratap Singh | https://www.iitbhu.ac.in/dept/mat/people/lpsinghapm | lpsingh.apm@iitbhu.ac.in | +91-9451895174 | Hyperbolic Partial Differential Equations, Conservation Laws, Non-Linear Waves, Computational Fluid Dynamics. |
+| Dr. Murali Krishna Vemuri | https://www.iitbhu.ac.in/dept/mat/people/mkvemurimat | mkvemuri.mat@iitbhu.ac.in | - | Harmonic analysis, Differential Geometry. |
+| Dr. Rajeev | https://www.iitbhu.ac.in/dept/mat/people/rajeevapm | rajeev.apm@iitbhu.ac.in | +91-8840401797 | Mathematical Modelling, Moving Boundary Problems, Phase change problems, Diffusion process in porous medium, Fractional derivatives. |
+| Dr. Rajesh Kumar Pandey | https://www.iitbhu.ac.in/dept/mat/people/rkpandeymat | rkpandey.mat@iitbhu.ac.in | +91-9453897736 | Differential Equations; Numerical Methods for Integro-differential Equations; Wavelets; Fractional Derivatives; Image Processing and Artificial Intelligence. |
+| Dr. Sanjay Kumar Pandey | https://www.iitbhu.ac.in/dept/mat/people/skpandeyapm | skpandey.apm@iitbhu.ac.in | +91-9450533132, +91-542-7165531 | Bio mechanics, Atmospheric vortex dynamics (fluid mechanics), Digital image processing, Graph Theory. |
+| Dr. Santosh Kumar Upadhyay | https://www.iitbhu.ac.in/dept/mat/people/skupadhyayapm | skupadhyay.apm@itbhu.ac.in | +91-9450112714 | Functional analysis, Harmonic Analysis, Integral Transforms, Pseudo-Differential Operator, Partial Differential Equation. |
+| Dr. Santwana Mukhopadhyay | https://www.iitbhu.ac.in/dept/mat/people/mukhosantapm | mukhosant.apm@iitbhu.ac.in | +91-9453358562 | Mathematical Modelling on Coupled Thermomechanical Problems, Non-Fourier Heat Conduction Theory, Nonlinear Dynamics. |
+| Dr. Subir Das | https://www.iitbhu.ac.in/dept/mat/people/sdasapm | sdas.apm@iitbhu.ac.in | +91-9451141269 | Fracture Mechanics, Mathematical Modelling, Fractional Calculus, Nonlinear Dynamics, Porous Media. |
+| Dr. Vineet Kumar Singh | https://www.iitbhu.ac.in/dept/mat/people/vksinghmat | vksingh.mat@iitbhu.ac.in | +91-7376716701 | Numerical Analysis, Computational Methods for Integral and Differential Equations, Fractional Calculus, Mathematical Biology, Operational Matrix based Methods. |
+| Dr. Abhash Kumar Jha | https://www.iitbhu.ac.in/dept/mat/people/abhashmat | abhash.mat@iitbhu.ac.in | +91-542-7165552 | Number theory and automorphic forms, Siegel modular forms, Jacobi forms. |
+| Dr. Anuradha Banerjee | https://www.iitbhu.ac.in/dept/mat/people/anuradhamat | anuradha.mat@iitbhu.ac.in | +91-8348521319 | Queueing Theory, Stochastic modeling. |
+| Dr. Debdas Ghosh | https://www.iitbhu.ac.in/dept/mat/people/debdasmat | debdas.mat@iitbhu.ac.in | +91-9735453726 | Continuous Optimization. |
+| Dr. Lavanya Selvaganesh | https://www.iitbhu.ac.in/dept/mat/people/lavanyasmat | lavanyas.mat@iitbhu.ac.in | +91-9841339208 | Graph Theory and Network Sciences: Algebraic, Spectral Graph Theory and Quantitative Analysis of Complex Networks. Algorithms and Computational Complexity: Graph Embedding, Survivable Routing in Networks. |
+| Dr. Sunil Kumar | https://www.iitbhu.ac.in/dept/mat/people/skumarmat | skumar.mat@iitbhu.ac.in | - | Numerical Analysis of Partial Differential Equations, Fractional Differential Equations, Artificial Intelligence, Medical Image Processing. |
+| Dr. Abhishek Kumar | https://www.iitbhu.ac.in/dept/mat/people/aksinghmat | aksingh.mat@itbhu.ac.in | 9793942048 | Numerical Methods, Fractional Differential Equation, Physics
+Informed Neural Network, Uncertainty Quantification, Wavelet Methods for FDEs. |
+| Dr. Amit Kumar | https://www.iitbhu.ac.in/dept/mat/people/amitmat | amit.mat@itbhu.ac.in | +91-542-7165541 | Probability Theory. |
+| Dr. Anoop Singh | https://www.iitbhu.ac.in/dept/mat/people/anoopsinghmat | anoopsingh.mat@iitbhu.ac.in | - | Algebraic Geometry, Complex Geometry. |
+| Dr. Bivas Khan | https://www.iitbhu.ac.in/dept/mat/people/bivasmat | bivas.mat@iitbhu.ac.in | +91-542-716-5927 | Algebraic and Tropical Geometry. |
+| Dr. Divya Goel | https://www.iitbhu.ac.in/dept/mat/people/divyamat | divya.mat@iitbhu.ac.in | - | Analysis of partial differential equations. |
+| Dr. Dipendu Pramanik | https://www.iitbhu.ac.in/dept/mat/people/dipendumat | dipendu.mat@iitbhu.ac.in | - | Mathematical Modelling of Elastic Waves, Theoretical Seismology, Wave Propagation, Porous Media, Non-local Elasticity, Non-linear Waves |
+| Dr. Indrajit Saha | https://www.iitbhu.ac.in/dept/mat/people/indrajitmat | indrajit.mat@itbhu.ac.in | - | Systemic Risk, Applied Probability, Operations Research, Statistics, Combinatorial Games. |
+| Dr. Kousik Dhara | https://www.iitbhu.ac.in/dept/mat/people/kousikmat | kousik.mat@iitbhu.ac.in | - | Functional Analysis, Operator Theory, Complex Analysis. |
+| Dr. Manish Kumar Khandelwal | https://www.iitbhu.ac.in/dept/mat/people/manishmat | manish.mat@iitbhu.ac.in | +91-9410595223 | Computational Fluid Dynamics (CFD), Hydrodynamic Stability Analysis, Convection in Porous Media, Magnetohydrodynamics, Geophysical Fluid Flow. |
+| Dr. Pankhuri Jain | https://www.iitbhu.ac.in/dept/mat/people/pankhurijainmat | pankhurijain.mat@itbhu.ac.in |  | Machine Learning, Deep Learning, Agentic AI, Fuzzy Logic, Assistive Technology |
+| Dr. Rakesh Arora | https://www.iitbhu.ac.in/dept/mat/people/rakeshmat | rakesh.mat@iitbhu.ac.in | +91-9971147742 | Analysis of Partial differential equations, Functional Analysis. |
+| Dr. Sheela Verma | https://www.iitbhu.ac.in/dept/mat/people/sheelamat | sheela.mat@iitbhu.ac.in | - | Spectral Geometry, Analysis on Manifolds, Riemannian Geometry. |
+| Dr. Satyendra Kumar Mishra | https://www.iitbhu.ac.in/dept/mat/people/satyendrakrmat | satyendrakr.mat@itbhu.ac.in | +91-7905849797 | Homological Algebra, (non)-associative algebras, Operads, and homotopy algebras. |
+| Dr. Surya Narayan Maharana | https://www.iitbhu.ac.in/dept/mat/people/suryamat | surya.mat@iitbhu.ac.in |  | Nemerics of PDE, Theory of Non-linear PDE systems (Fluid Flow Problems), Scientific Computing. |
+| Dr. Tripti Midha | https://www.iitbhu.ac.in/dept/mat/people/triptimat | tripti.mat@itbhu.ac.in |  | Stochastic Modeling of Bioinformatic Processes, Parameter Estimation, Machine Learning, Trade-off in bioinformatics processing. |
+| Dr. Vishvesh Kumar | https://www.iitbhu.ac.in/dept/mat/people/vishveshmat | vishvesh.mat@iitbhu.ac.in | - | Harmonic analysis, Pseudo-differential operators, Partial differential equations, Analysis on Lie groups. |

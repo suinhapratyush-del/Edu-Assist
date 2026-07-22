@@ -1,0 +1,14 @@
+# Department Staff
+
+| Name | Designation | Email | Phone |
+|---|---|---|---|
+| Nafees Akhtar | Junior Superintendent | nafeesakhtar.ms@itbhu.ac.in | 9305197040 |
+| Anil Kumar Mishra | Technical Superintendent | akmishra.ts@itbhu.ac.in | 9793063205 |
+| Ram Pyare | Junior Technical Superintendent | rampyare.ts@itbhu.ac.in | 7897721248 |
+| Neha Gautam | Senior Assistant | nehag.ms@itbhu.ac.in | 9559464224 |
+| Niraj Kumar | Junior Technician | nirajkumar.ts@itbhu.ac.in | 9354365655 |
+| Prashun Jaiswal | Junior Technician | prashun.ts@itbhu.ac.in |  |
+| Amod Kumar Patel | Office Assistant | amodkumar1988@gmail.com | 9795928150 |
+| Nagma Praveen | Office Assistant | nagma876@gmail.com | 7652099060 |
+| Pintu Kumar Mahto | Multi Tasking- Staff | pintu.kr3972@gmail.com | 8090673972 |
+| Ved Prakash Yadav | Multi Tasking- Staff | rdsvpy@gmail.com | 9454545539 |

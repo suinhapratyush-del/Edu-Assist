@@ -1,0 +1,33 @@
+# --- Core ---
+fastapi
+uvicorn
+streamlit
+requests
+
+# --- LangChain ---
+langchain
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-huggingface
+langchain-qdrant
+
+# --- Vector DB ---
+qdrant-client
+
+# --- Embeddings & Reranker ---
+sentence-transformers
+torch
+
+# --- LLM ---
+groq
+
+# --- BM25 ---
+rank-bm25
+
+# --- Utilities ---
+python-dotenv
+pdfplumber
+beautifulsoup4
+trafilatura
+openai

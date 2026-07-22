@@ -1,0 +1,7 @@
+Events
+| Date | Title | Type | Coordinator(s)/Organizer(s) | Attachment |
+|---|---|---|---|---|
+| 14 - 16 Mar | 2026 | 1st international conference on Mathematical Optimization Theory and Applications | Conference | Dr. Debdas Ghosh, Dr. Amit Kumar | Website |
+| 26 - 27 Feb | 2026 | Workshop On Advances in Partial Differential Equations | Workshop | Dr. Sunil Kumar | Brochure |
+| 03 - 05 Jul | 2024 | 2nd International Conference on Recent Advances in Applied Mathematics (RAAM 2024) | Conference | Dr. Rajesh K. Pandey | Brochure |
+| 19 - 22 Dec | 2022 | International Conference on Nonlinear Applied Analysis and Optimization and National Mathematics Day | Conference | Dr. A K Jha | Brochure |

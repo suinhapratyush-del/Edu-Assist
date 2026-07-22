@@ -1,0 +1,32 @@
+# Research Areas & Faculty Expertise
+
+## Field: Algebra, Combinatorics and Number Theory
+**Description:** The group’s work widely spans algebra, coding theory, cryptography, combinatorics, discrete mathematics, and number theory.
+
+**Professors:** Dr. Ashok Ji Gupta, Dr. Lavanya Selvaganesh, Dr. Abhash Kumar Jha, Dr. Anoop Singh, Dr. Satyendra Kumar Mishra, Dr. Bivas Khan
+
+## Field: Analysis
+**Description:** This group specializes in applied functional analysis and operator theory, harmonic analysis.
+
+**Professors:** Dr. Murali Krishna Vemuri, Dr. Sheela Verma, Dr. Divya Goel, Dr. Rakesh Arora, Dr. Kousik Dhara
+
+## Field: Geometry
+**Description:** The focus of this group is mainly in the fields of Riemannian, spectral, differential, algebraic and complex geometries.
+
+**Professors:** Dr. Murali Krishna Vemuri, Dr. Sheela Verma, Dr. Anoop Singh, Dr. Bivas Khan
+
+## Field: Differential Equations
+**Description:** This group primarily focuses on a class of differential equations that arise in various real-world phenomena.
+
+**Professors:** Dr. Lal Pratap Singh, Dr. Santwana Mukhopadhyay, Dr. Subir Das, Dr. Rajeev, Dr.Vineet Kumar Singh, Dr. Rajesh Kumar Pandey, Dr. Sunil Kumar, Dr. Divya Goel, Dr. Rakesh Arora, Dr. Manish Kumar Khandelwal
+
+## Field: Mathematical Modeling and Computing
+**Description:** In this area, our group involves in the development and use of advanced mathematical and computational models.
+
+**Professors:** Dr. Sanjay Kumar Pandey, Dr. Santwana Mukhopadhyay, Dr. Subir Das, Dr. Rajeev, Dr.Vineet Kumar Singh, Dr. Rajesh Kumar Pandey
+
+## Field: RProbability, Statistics and Optimization
+**Description:** Our work is on developing advanced mathematical tools in probability theory, stochastic modeling, queueing theory.
+
+**Professors:** Dr. Debdas Ghosh, Dr. Anuradha Banerjee, Dr. Amit Kumar
+
